@@ -1,0 +1,4 @@
+build/
+output_*.png
+__pycache__/
+*.pyc
